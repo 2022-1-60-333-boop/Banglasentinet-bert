@@ -1,0 +1,39 @@
+{
+  "task": "polarity",
+  "dataset": "BanglaSentiNet 28k",
+  "seed": 42,
+  "split": "70/15/15 stratified",
+  "hyperparameters": {
+    "lr": 3e-05,
+    "batch": 32,
+    "epochs": 6,
+    "max_len": 128,
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "warmup": 0.1,
+    "class_weights": false
+  },
+  "hardware": "Tesla T4",
+  "results": [
+    {
+      "Model": "bert-base-multilingual-cased",
+      "Accuracy": 0.652,
+      "Macro Precision": 0.6373,
+      "Macro Recall": 0.6366,
+      "Macro F1": 0.6354,
+      "Weighted F1": 0.6541,
+      "Train time (min)": 14.8111,
+      "Hardware": "Tesla T4"
+    },
+    {
+      "Model": "csebuetnlp/banglabert",
+      "Accuracy": 0.8111,
+      "Macro Precision": 0.7951,
+      "Macro Recall": 0.7981,
+      "Macro F1": 0.7961,
+      "Weighted F1": 0.8118,
+      "Train time (min)": 12.876,
+      "Hardware": "Tesla T4"
+    }
+  ]
+}

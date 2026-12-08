@@ -1,0 +1,39 @@
+{
+  "task": "emotion",
+  "dataset": "BanglaSentiNet 28k",
+  "seed": 42,
+  "split": "70/15/15 stratified",
+  "hyperparameters": {
+    "lr": 3e-05,
+    "batch": 32,
+    "epochs": 6,
+    "max_len": 128,
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "warmup": 0.1,
+    "class_weights": false
+  },
+  "hardware": "Tesla T4",
+  "results": [
+    {
+      "Model": "bert-base-multilingual-cased",
+      "Accuracy": 0.6387,
+      "Macro Precision": 0.641,
+      "Macro Recall": 0.6364,
+      "Macro F1": 0.638,
+      "Weighted F1": 0.639,
+      "Train time (min)": 14.8122,
+      "Hardware": "Tesla T4"
+    },
+    {
+      "Model": "csebuetnlp/banglabert",
+      "Accuracy": 0.8059,
+      "Macro Precision": 0.8025,
+      "Macro Recall": 0.8017,
+      "Macro F1": 0.8011,
+      "Weighted F1": 0.8058,
+      "Train time (min)": 12.8537,
+      "Hardware": "Tesla T4"
+    }
+  ]
+}
